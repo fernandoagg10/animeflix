@@ -1,0 +1,181 @@
+.anime-detail-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.back-btn {
+  padding: 0.75rem 1.5rem;
+  background: #1a1a2e;
+  color: #00d4ff;
+  border: 2px solid #00d4ff;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #00d4ff;
+  color: #000;
+}
+
+.anime-detail {
+  background: #1a1a2e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 212, 255, 0.2);
+}
+
+.anime-detail-header {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  padding: 3rem;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .anime-detail-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.detail-image {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+}
+
+.anime-detail-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 2rem;
+}
+
+.anime-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 8px;
+  border-left: 4px solid #00d4ff;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat .label {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+.stat .value {
+  font-size: 1.2rem;
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+.action-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .action-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+.watch-btn,
+.favorite-btn,
+.whatsapp-btn {
+  padding: 1rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.watch-btn {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  color: #000;
+}
+
+.watch-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 212, 255, 0.4);
+}
+
+.favorite-btn {
+  background: #2a2a3e;
+  color: #ff6b6b;
+  border: 2px solid #ff6b6b;
+}
+
+.favorite-btn:hover {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.favorite-btn.active {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.whatsapp-btn {
+  background: #25d366;
+  color: #fff;
+}
+
+.whatsapp-btn:hover {
+  background: #1fa857;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.video-player {
+  padding: 3rem;
+  background: rgba(0, 212, 255, 0.05);
+  border-top: 2px solid #00d4ff;
+}
+
+.video-player h2 {
+  margin-bottom: 1.5rem;
+  color: #00d4ff;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
