@@ -26,7 +26,8 @@ export default function AuthModal({ onClose, onLogin }) {
     setLoading(true)
 
     try {
-      const endpoint = isLogin ? '/api/auth/login' : '/api/auth/register'
+      const apiUrl = process.env.VITE_API_URL || 'http://localhost:5000';
+      const endpoint = isLogin ? `${apiUrl}/api/auth/login` : `${apiUrl}/api/auth/register`
       const payload = isLogin 
         ? { email: formData.email, password: formData.password }
         : { username: formData.username, email: formData.email, password: formData.password }

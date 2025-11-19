@@ -11,8 +11,9 @@ export default function AnimeDetail({ anime, onBack, user }) {
     }
 
     try {
+      const apiUrl = process.env.VITE_API_URL || 'http://localhost:5000';
       const token = localStorage.getItem('token')
-      const response = await fetch(`/api/favorites/${anime.id}`, {
+      const response = await fetch(`${apiUrl}/api/favorites/${anime.id}`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`

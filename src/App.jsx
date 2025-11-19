@@ -26,7 +26,8 @@ function App() {
 
   const fetchAnimes = async () => {
     try {
-      const response = await fetch('/api/animes')
+      const apiUrl = process.env.VITE_API_URL || 'http://localhost:5000';
+      const response = await fetch(`${apiUrl}/api/animes`)
       const data = await response.json()
       setAnimes(data)
       setLoading(false)

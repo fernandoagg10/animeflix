@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: animeflix-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        value: your-secret-key-change-this-in-production
+    healthCheckPath: /api/health
+    autoDeploy: true
